@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.gitignore
+.env*
+!.env.production
+*.md
+dev-output.txt
+dev.err
+dev.log
+prod.bat
+start.bat
